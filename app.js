@@ -3,18 +3,10 @@
  var stopBtn = document.getElementById("stop");
  var resetBtn = document.getElementById("reset");
 
-
- // console.log(display);
- // console.log(startBtn);
- // console.log(stopBtn);
- // console.log(resetBtn);
-
  var hours = 0;
  var minutes = 0;
  var seconds = 0;
-
  var timer = null;
-
 
  function showTime(){
    var h = hours;
@@ -55,7 +47,7 @@
      }
 
      showTime();
-   },1000)
+   },100)
  }
 
  function stopTimer(){
@@ -73,7 +65,5 @@
 
    showTime();
  }
-
-
 
  showTime();
